@@ -97,7 +97,7 @@ Through this project, I gained experience in:
 The project is deployed using Netlify.
 
 Live Link:
-https://your-netlify-link.netlify.app
+https://spotify-clone-deepanshu.netlify.app/
 
 ---
 
