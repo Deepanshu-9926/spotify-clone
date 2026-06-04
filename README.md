@@ -4,7 +4,7 @@ A responsive Spotify-inspired web player interface built using HTML, CSS, and Ja
 
 ## 🚀 Live Demo
 
-https://your-netlify-link.netlify.app
+https://spotify-clone-deepanshu.netlify.app
 
 ## 📂 GitHub Repository
 
